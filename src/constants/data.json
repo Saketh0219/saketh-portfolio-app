@@ -1,0 +1,96 @@
+{
+  "profile": {
+    "name": "Saketh Gajula",
+    "role": "Full Stack Software Developer",
+    "bio": "Full Stack Software Developer with 2.7 years of experience building mobile applications and backend APIs using React Native, .NET MAUI, and ASP.NET Core. Developed patient management systems, maintenance tracking apps, and payment integration systems. Proficient in AI-assisted development using GitHub Copilot, Claude Code, and agentic workflows. Microsoft Certified: Azure Data Engineer Associate (DP-203).",
+    "email": "sakethgajula19@gmail.com",
+    "github": "https://github.com/gajulasaketh",
+    "linkedin": "https://www.linkedin.com/in/gajulasaketh",
+    "image": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&q=80&w=200"
+  },
+  "projects": [
+    {
+      "id": "1",
+      "title": "Dentomate AI",
+      "description": "A cross-platform patient management mobile app enabling doctors to manage appointments, visit history, and medical reports. Initially built with .NET MAUI, later migrated to React Native for improved performance and UI flexibility.",
+      "techStack": [".NET MAUI", "React Native", "REST API"],
+      "image": "../assets/DentomateDashboard.jpg",
+      "links": {
+        "repo": "",
+        "demo": ""
+      }
+    },
+    {
+      "id": "2",
+      "title": "FireExt",
+      "description": "Fire Extinguisher Maintenance System to track 1,500+ extinguishers across multiple locations using NFC tags, with quarterly inspections, automatic due date calculations, and 5-year pressure test tracking.",
+      "techStack": ["React Native", "ASP.NET Core Web API", "NFC", "Azure Blob Storage"],
+      "image": "../assets/FireExtDashboard.jpg",
+      "links": {
+        "repo": "",
+        "demo": ""
+      }
+    },
+    {
+      "id": "3",
+      "title": "LoveMyLotto",
+      "description": "A web application with PayPal payment gateway integration supporting secure one-time payments and subscription-based billing, with robust transaction processing and error handling.",
+      "techStack": ["ASP.NET Core Web API", "PayPal API"],
+      "image": "https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?auto=format&fit=crop&q=80&w=400",
+      "links": {
+        "repo": "",
+        "demo": ""
+      }
+    },
+    {
+      "id": "4",
+      "title": "BITC LMS",
+      "description": "An online learning management mobile application for course browsing, progress tracking, and learning flow screens with backend integration for real-time course and user data synchronization.",
+      "techStack": ["React Native", "JavaScript"],
+      "image": "https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&q=80&w=400",
+      "links": {
+        "repo": "",
+        "demo": ""
+      }
+    }
+  ],
+  "experience": [
+    {
+      "id": "1",
+      "company": "Deccansoft Software Services Pvt. Ltd",
+      "role": "Full Stack Developer",
+      "duration": "2023 - Present",
+      "description": "Developing cross-platform mobile apps with React Native and .NET MAUI, building ASP.NET Core Web APIs, and leveraging AI-assisted development tools (GitHub Copilot, Claude Code) to accelerate delivery."
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming Languages",
+      "items": ["C#", "Java"]
+    },
+    {
+      "category": "Frameworks",
+      "items": ["ASP.NET Core", "Web API", "ASP.NET MVC", "React TS", ".NET MAUI"]
+    },
+    {
+      "category": "UI Technologies",
+      "items": ["HTML", "CSS", "NativeWind", "JavaScript", "TypeScript"]
+    },
+    {
+      "category": "Databases",
+      "items": ["MySQL", "Oracle"]
+    },
+    {
+      "category": "Cloud",
+      "items": ["Microsoft Azure", "Azure Data Factory", "Azure Storage"]
+    },
+    {
+      "category": "AI-Assisted Dev",
+      "items": ["GitHub Copilot", "Claude Code", "AI Agents"]
+    },
+    {
+      "category": "Tools",
+      "items": ["Git", "Postman", "Swagger", "Visual Studio", "VS Code"]
+    }
+  ]
+}
